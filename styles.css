@@ -1047,7 +1047,7 @@ html.is-hidden .hero::after { animation-play-state: paused; }
 .ev-hint { display: inline-flex; align-items: center; gap: 8px; color: var(--brass); font-weight: 600; }
 .ev-hint .icon { width: 16px; height: 16px; animation: nudge 2.4s var(--ease-soft) infinite; }
 @keyframes nudge { 0%, 60%, 100% { transform: none; } 30% { transform: translateX(5px); } }
-@media (min-width: 1000px) { .ev-hint { display: none; } }
+@media (min-width: 1000px) { .elevation figcaption { display: none; } }
 
 /* layers recede into the dawn haze: pale far peaks, sage foothills, a forest ridge in front */
 .ev-far { fill: #DDDFD2; }
